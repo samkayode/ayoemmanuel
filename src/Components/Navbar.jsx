@@ -30,45 +30,61 @@ const Navbar = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <ul className="hidden md:flex text-stone-100">
-            <a href="/" className="cursor-pointer hover:text-amber-400 px-6">
-              Home
-            </a>
 
-            <a
-              href="/#About"
-              className="cursor-pointer px-6 hover:text-amber-400"
-            >
-              About
-            </a>
+          <ul className="hidden md:flex items-center text-stone-100">
+            <li>
+              <a
+                href="/"
+                className="cursor-pointer hover:text-amber-400 px-6 transition duration-700"
+              >
+                Home
+              </a>
+            </li>
 
-            <a
-              href="/#Services"
-              className="cursor-pointer px-6 hover:text-amber-400"
-            >
-              Services
-            </a>
+            <li>
+              <a
+                href="/#About"
+                className="cursor-pointer px-6 hover:text-amber-400 transition duration-700"
+              >
+                About
+              </a>
+            </li>
 
-            <a
-              href="/#Gallery"
-              className="cursor-pointer px-6 hover:text-amber-400"
-            >
-              Gallery
-            </a>
+            <li>
+              <a
+                href="/#Services"
+                className="cursor-pointer px-6 hover:text-amber-400 transition duration-700"
+              >
+                Services
+              </a>
+            </li>
 
-            <a
-              href="/#Contact"
-              className="cursor-pointer px-4 hover:text-amber-400"
-            >
-              Contact
-            </a>
+            <li>
+              <a
+                href="/#Gallery"
+                className="cursor-pointer px-6 hover:text-amber-400 transition duration-700"
+              >
+                Gallery
+              </a>
+            </li>
 
-            <Link
-              to="/support"
-              className="cursor-pointer px-4 hover:text-amber-400 transition duration-700"
-            >
-              Support
-            </Link>
+            <li>
+              <a
+                href="/#Contact"
+                className="cursor-pointer px-4 hover:text-amber-400 transition duration-700"
+              >
+                Contact
+              </a>
+            </li>
+
+            <li>
+              <Link
+                to="/support"
+                className="cursor-pointer px-4 hover:text-amber-400 transition duration-700"
+              >
+                Support
+              </Link>
+            </li>
           </ul>
 
           {/* Desktop Booking Button */}
