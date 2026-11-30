@@ -30,61 +30,65 @@ const Navbar = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <ul className="hidden md:flex items-center text-stone-100">
-            <li>
-              <a
-                href="/"
-                className="block cursor-pointer hover:text-amber-400 px-6 transition duration-700"
-              >
-                Home
-              </a>
-            </li>
 
-            <li>
-              <a
-                href="/#About"
-                className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
-              >
-                About
-              </a>
-            </li>
+          {/* Desktop Navigation */}
+          <nav aria-label="Main navigation">
+            <ul className="hidden md:flex items-center text-stone-100">
+              <li>
+                <a
+                  href="/"
+                  className="block cursor-pointer hover:text-amber-400 px-6 transition duration-700"
+                >
+                  Home
+                </a>
+              </li>
 
-            <li>
-              <a
-                href="/#Services"
-                className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
-              >
-                Services
-              </a>
-            </li>
+              <li>
+                <a
+                  href="/#About"
+                  className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
+                >
+                  About
+                </a>
+              </li>
 
-            <li>
-              <a
-                href="/#Gallery"
-                className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
-              >
-                Gallery
-              </a>
-            </li>
+              <li>
+                <a
+                  href="/#Services"
+                  className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
+                >
+                  Services
+                </a>
+              </li>
 
-            <li>
-              <a
-                href="/#Contact"
-                className="block cursor-pointer px-4 hover:text-amber-400 transition duration-700"
-              >
-                Contact
-              </a>
-            </li>
+              <li>
+                <a
+                  href="/#Gallery"
+                  className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
+                >
+                  Gallery
+                </a>
+              </li>
 
-            <li>
-              <Link
-                to="/support"
-                className="block cursor-pointer px-4 hover:text-amber-400 transition duration-700"
-              >
-                Support
-              </Link>
-            </li>
-          </ul>
+              <li>
+                <a
+                  href="/#Contact"
+                  className="block cursor-pointer px-4 hover:text-amber-400 transition duration-700"
+                >
+                  Contact
+                </a>
+              </li>
+
+              <li>
+                <Link
+                  to="/support"
+                  className="block cursor-pointer px-4 hover:text-amber-400 transition duration-700"
+                >
+                  Support
+                </Link>
+              </li>
+            </ul>
+          </nav>
 
           {/* Desktop Booking Button */}
           <a
