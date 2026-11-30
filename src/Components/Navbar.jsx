@@ -30,12 +30,11 @@ const Navbar = () => {
           </div>
 
           {/* Desktop Navigation */}
-
           <ul className="hidden md:flex items-center text-stone-100">
             <li>
               <a
                 href="/"
-                className="cursor-pointer hover:text-amber-400 px-6 transition duration-700"
+                className="block cursor-pointer hover:text-amber-400 px-6 transition duration-700"
               >
                 Home
               </a>
@@ -44,7 +43,7 @@ const Navbar = () => {
             <li>
               <a
                 href="/#About"
-                className="cursor-pointer px-6 hover:text-amber-400 transition duration-700"
+                className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
               >
                 About
               </a>
@@ -53,7 +52,7 @@ const Navbar = () => {
             <li>
               <a
                 href="/#Services"
-                className="cursor-pointer px-6 hover:text-amber-400 transition duration-700"
+                className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
               >
                 Services
               </a>
@@ -62,7 +61,7 @@ const Navbar = () => {
             <li>
               <a
                 href="/#Gallery"
-                className="cursor-pointer px-6 hover:text-amber-400 transition duration-700"
+                className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
               >
                 Gallery
               </a>
@@ -71,7 +70,7 @@ const Navbar = () => {
             <li>
               <a
                 href="/#Contact"
-                className="cursor-pointer px-4 hover:text-amber-400 transition duration-700"
+                className="block cursor-pointer px-4 hover:text-amber-400 transition duration-700"
               >
                 Contact
               </a>
@@ -80,7 +79,7 @@ const Navbar = () => {
             <li>
               <Link
                 to="/support"
-                className="cursor-pointer px-4 hover:text-amber-400 transition duration-700"
+                className="block cursor-pointer px-4 hover:text-amber-400 transition duration-700"
               >
                 Support
               </Link>
@@ -97,8 +96,11 @@ const Navbar = () => {
 
           {/* Mobile Menu Button */}
           <button
+            type="button"
             onClick={openMenu}
             aria-label="Open navigation menu"
+            aria-expanded={isMenu}
+            aria-controls="mobile-navigation"
             className="text-amber-200 hover:text-amber-400 transition-colors duration-300 flex justify-end cursor-pointer md:hidden"
           >
             <Menu size={28} />
@@ -108,13 +110,17 @@ const Navbar = () => {
 
       {/* Mobile Navigation */}
       {isMenu && (
-        <div className="fixed inset-0 z-50 bg-[#151515] items-center md:hidden">
+        <div
+          id="mobile-navigation"
+          className="fixed inset-0 z-50 bg-[#151515] items-center md:hidden"
+        >
           <div className="flex justify-between items-center px-6 py-4">
             <Link to="/" onClick={closeMenu} className="text-stone-100">
               ayoemmanuel
             </Link>
 
             <button
+              type="button"
               onClick={closeMenu}
               aria-label="Close navigation menu"
               className="cursor-pointer text-amber-400 hover:text-amber-300 transition-colors duration-500"
@@ -125,53 +131,65 @@ const Navbar = () => {
 
           <div className="flex justify-center py-4 mt-6">
             <ul className="text-stone-100 flex flex-col gap-6 text-xl">
-              <a
-                href="/"
-                onClick={closeMenu}
-                className="cursor-pointer hover:text-amber-400 transition duration-700 px-6"
-              >
-                Home
-              </a>
+              <li>
+                <a
+                  href="/"
+                  onClick={closeMenu}
+                  className="block cursor-pointer hover:text-amber-400 transition duration-700 px-6"
+                >
+                  Home
+                </a>
+              </li>
 
-              <a
-                href="/#About"
-                onClick={closeMenu}
-                className="cursor-pointer px-6 hover:text-amber-400 transition duration-700"
-              >
-                About
-              </a>
+              <li>
+                <a
+                  href="/#About"
+                  onClick={closeMenu}
+                  className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
+                >
+                  About
+                </a>
+              </li>
 
-              <a
-                href="/#Services"
-                onClick={closeMenu}
-                className="cursor-pointer px-6 hover:text-amber-400 transition duration-700"
-              >
-                Services
-              </a>
+              <li>
+                <a
+                  href="/#Services"
+                  onClick={closeMenu}
+                  className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
+                >
+                  Services
+                </a>
+              </li>
 
-              <a
-                href="/#Gallery"
-                onClick={closeMenu}
-                className="cursor-pointer px-6 hover:text-amber-400 transition duration-700"
-              >
-                Gallery
-              </a>
+              <li>
+                <a
+                  href="/#Gallery"
+                  onClick={closeMenu}
+                  className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
+                >
+                  Gallery
+                </a>
+              </li>
 
-              <a
-                href="/#Contact"
-                onClick={closeMenu}
-                className="cursor-pointer px-4 hover:text-amber-400 transition duration-700"
-              >
-                Contact
-              </a>
+              <li>
+                <a
+                  href="/#Contact"
+                  onClick={closeMenu}
+                  className="block cursor-pointer px-4 hover:text-amber-400 transition duration-700"
+                >
+                  Contact
+                </a>
+              </li>
 
-              <Link
-                to="/support"
-                onClick={closeMenu}
-                className="cursor-pointer px-4 hover:text-amber-400 transition duration-700"
-              >
-                Support
-              </Link>
+              <li>
+                <Link
+                  to="/support"
+                  onClick={closeMenu}
+                  className="block cursor-pointer px-4 hover:text-amber-400 transition duration-700"
+                >
+                  Support
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -181,6 +199,7 @@ const Navbar = () => {
               href="https://www.facebook.com/share/19oF8sDqmR/?mibextid=wwXIfr"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Facebook"
               className="hover:text-amber-300 transition-colors duration-300"
             >
               <FaFacebookF size={22} />
@@ -190,6 +209,7 @@ const Navbar = () => {
               href="https://www.instagram.com/iamayoemmanuel?srtk=MWtiZzAwcXd0OGZobw%3D%3D&utm_source=qr"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Instagram"
               className="hover:text-amber-300 transition-colors duration-300"
             >
               <FaInstagram size={22} />
@@ -199,6 +219,7 @@ const Navbar = () => {
               href="https://youtube.com/@iamayoemmanuel?feature=shared"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="YouTube"
               className="hover:text-amber-300 transition-colors duration-300"
             >
               <FaYoutube size={22} />
@@ -210,7 +231,7 @@ const Navbar = () => {
             <a
               href="/#Contact"
               onClick={closeMenu}
-              className="rounded-2xl bg-amber-300 px-8 py-3 w-80 hover:bg-amber-400 transition duration-700"
+              className="rounded-2xl bg-amber-300 text-black font-semibold px-8 py-3 w-80 hover:bg-amber-400 transition duration-700"
             >
               Book The Date
             </a>
@@ -218,7 +239,7 @@ const Navbar = () => {
             <a
               href="/#Gallery"
               onClick={closeMenu}
-              className="text-stone-100 bg-gray-700 rounded-2xl px-8 py-3 w-80 hover:bg-gray-800 transition duration-700"
+              className="text-white bg-gray-700 rounded-2xl px-8 py-3 w-80 hover:bg-gray-800 transition duration-700"
             >
               Watch Performance
             </a>
