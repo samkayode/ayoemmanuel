@@ -7,14 +7,19 @@ import Footer from "./Components/Footer";
 import Services from "./Components/Services";
 import Gallery from "./Components/Gallery";
 import Support from "./Pages/Support";
+
 function Home() {
   return (
     <div>
       <Hearder />
-      <About />
-      <Services />
-      <Gallery />
-      <Contact />
+
+      <main id="main-content">
+        <About />
+        <Services />
+        <Gallery />
+        <Contact />
+      </main>
+
       <Footer />
     </div>
   );
