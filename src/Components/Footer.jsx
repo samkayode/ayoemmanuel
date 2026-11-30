@@ -15,7 +15,7 @@ const Footer = () => {
 
         <div className="flex justify-center overflow-hidden py-4 mt-2">
           <nav aria-label="Footer navigation">
-            <ul className="text-stone-100 flex flex-col md:flex-row text-sm">
+            <ul className="text-stone-100 flex flex-col md:flex-row gap-2 md:gap-1 text-sm">
               <li>
                 <a
                   href="#Header"
@@ -37,7 +37,7 @@ const Footer = () => {
               <li>
                 <a
                   href="#Services"
-                  className="block cursor-pointer px-3 hover:text-amber-400 transition duration-700"
+                  className="flex items-center min-h-11 cursor-pointer px-3 py-3 hover:text-amber-400 transition duration-700"
                 >
                   Services
                 </a>
