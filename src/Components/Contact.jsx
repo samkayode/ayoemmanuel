@@ -100,7 +100,7 @@ const Contact = () => {
   ];
 
   const inputStyle =
-    "block w-full min-w-0 max-w-full box-border appearance-none bg-[#171717] border border-[#333333] rounded-lg px-4 py-3.5 text-sm text-stone-200 placeholder:text-stone-600 outline-none focus:border-amber-400 transition-colors duration-300";
+    "block w-full min-w-0 max-w-full box-border appearance-none bg-[#171717] border border-[#444444] rounded-lg px-4 py-3.5 text-sm text-white placeholder:text-stone-300 outline-none focus:border-amber-400 focus:ring-1 focus:ring-amber-400 transition-colors duration-300";
 
   return (
     <section
@@ -218,6 +218,7 @@ const Contact = () => {
           </div>
 
           {/* RIGHT SECTION - BOOKING FORM */}
+
           <div className="lg:col-span-3 min-w-0 bg-[#1c1c1c] border border-[#292929] rounded-2xl p-4 sm:p-8 lg:p-10">
             <div className="mb-8">
               <div className="flex items-center gap-3 mb-3">
@@ -228,11 +229,11 @@ const Contact = () => {
                 </p>
               </div>
 
-              <h3 className="text-2xl sm:text-3xl font-semibold text-stone-100 mb-3">
+              <h3 className="text-2xl sm:text-3xl font-semibold text-white mb-3">
                 Book A Performance
               </h3>
 
-              <p className="text-stone-400 text-sm leading-6">
+              <p className="text-stone-300 text-sm leading-6">
                 Share a few details about your event and I'll get back to you as
                 soon as possible.
               </p>
@@ -244,7 +245,7 @@ const Contact = () => {
                 <div className="min-w-0">
                   <label
                     htmlFor="name"
-                    className="block text-stone-300 text-sm mb-2"
+                    className="block text-stone-200 text-sm mb-2"
                   >
                     Full Name
                   </label>
@@ -265,7 +266,7 @@ const Contact = () => {
                 <div className="min-w-0">
                   <label
                     htmlFor="email"
-                    className="block text-stone-300 text-sm mb-2"
+                    className="block text-stone-200 text-sm mb-2"
                   >
                     Email Address
                   </label>
@@ -286,7 +287,7 @@ const Contact = () => {
                 <div className="min-w-0">
                   <label
                     htmlFor="phone"
-                    className="block text-stone-300 text-sm mb-2"
+                    className="block text-stone-200 text-sm mb-2"
                   >
                     Phone Number *
                   </label>
@@ -307,7 +308,7 @@ const Contact = () => {
                 <div className="min-w-0">
                   <label
                     htmlFor="eventType"
-                    className="block text-stone-300 text-sm mb-2"
+                    className="block text-stone-200 text-sm mb-2"
                   >
                     Event Type *
                   </label>
@@ -318,7 +319,7 @@ const Contact = () => {
                     value={formData.eventType}
                     onChange={handleChange}
                     className={`${inputStyle} ${
-                      formData.eventType ? "text-stone-200" : "text-stone-600"
+                      formData.eventType ? "text-white" : "text-stone-300"
                     }`}
                     required
                   >
@@ -344,7 +345,7 @@ const Contact = () => {
                 <div className="min-w-0 w-full">
                   <label
                     htmlFor="eventDate"
-                    className="block text-stone-300 text-sm mb-2"
+                    className="block text-stone-200 text-sm mb-2"
                   >
                     Event Date *
                   </label>
@@ -365,7 +366,7 @@ const Contact = () => {
                 <div className="min-w-0">
                   <label
                     htmlFor="location"
-                    className="block text-stone-300 text-sm mb-2"
+                    className="block text-stone-200 text-sm mb-2"
                   >
                     Event Location *
                   </label>
@@ -387,7 +388,7 @@ const Contact = () => {
               <div className="min-w-0">
                 <label
                   htmlFor="message"
-                  className="block text-stone-300 text-sm mb-2"
+                  className="block text-stone-200 text-sm mb-2"
                 >
                   Tell Me About Your Event *
                 </label>
@@ -423,7 +424,7 @@ const Contact = () => {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full flex items-center justify-center gap-3 bg-amber-400 text-black font-semibold py-4 rounded-lg hover:bg-amber-300 transition-all duration-300 disabled:opacity-60 disabled:cursor-not-allowed"
+                className="w-full flex items-center justify-center gap-3 bg-amber-400 text-black font-semibold py-4 rounded-lg hover:bg-amber-300 transition-all duration-300 disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-400"
               >
                 {loading ? (
                   <>
@@ -438,7 +439,8 @@ const Contact = () => {
                 )}
               </button>
 
-              <p className="text-stone-500 text-xs text-center">
+              {/* Privacy Notice */}
+              <p className="text-stone-300 text-sm text-center leading-6">
                 Your information will only be used to respond to your enquiry.
               </p>
             </form>
