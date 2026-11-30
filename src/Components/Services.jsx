@@ -7,37 +7,42 @@ const Services = () => {
       description:
         "Bring every celebration to life with captivating percussion rhythms, vibrant beats and energetic live performances for special occasions and events.",
       image: "/IMG_8589.png",
+      alt: "Ayoemmanuel performing energetic live percussion music at an Afrobeat concert",
     },
     {
       title: "Birthday Party",
       description:
         "Create unforgettable moments with soulful saxophone performances for birthdays, weddings, private celebrations, corporate events and special occasions.",
       image: "/birthday4.JPG",
+      alt: "Ayoemmanuel entertaining guests with live saxophone music at a birthday celebration",
     },
-
     {
       title: "Talking Drum",
       description:
         "Celebrate the beauty of African culture with captivating talking drum performances for traditional ceremonies, cultural celebrations and special events.",
       image: "/private2.PNG",
+      alt: "Ayoemmanuel performing traditional African talking drum music",
     },
     {
-      title: "Live Music  Performances",
+      title: "Live Music Performances",
       description:
         "Bring energy and rhythm to your celebrations with engaging bongo drum performances for parties, live events and memorable occasions.",
       image: "/IMG_8173.png",
+      alt: "Ayoemmanuel delivering a live percussion performance at an event",
     },
     {
-      title: "Weddding Event",
+      title: "Wedding Event",
       description:
         "Experience a unique musical atmosphere with a blend of saxophone, talking drum and bongo drums for an unforgettable live performance.",
       image: "/2.jpeg",
+      alt: "Live musical entertainment for a wedding celebration by Ayoemmanuel",
     },
     {
       title: "Festival",
       description:
         "Bring energy and excitement to festivals with captivating live music performances that entertain audiences and create unforgettable moments.",
       image: "/FESTIVAL.jpeg",
+      alt: "Ayoemmanuel performing live music at a festival",
     },
   ];
 
@@ -74,7 +79,9 @@ const Services = () => {
               <div className="h-64 overflow-hidden">
                 <img
                   src={service.image}
-                  alt={service.title}
+                  alt={service.alt}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 />
               </div>

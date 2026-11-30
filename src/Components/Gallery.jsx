@@ -5,9 +5,10 @@ const galleryItems = [
   {
     id: 1,
     type: "image",
-    title: "AFROBEAT CONCERT",
+    title: "Afrobeat Concert",
     category: "Live Performance",
     image: "/Dramatic.png",
+    alt: "Ayoemmanuel performing live Afrobeat percussion music",
     size: "md:row-span-2",
   },
   {
@@ -16,25 +17,26 @@ const galleryItems = [
     title: "Live Saxophone Performance",
     category: "Live Performance",
     image: "/private3.PNG",
+    alt: "Ayoemmanuel performing a live saxophone show",
     size: "md:row-span-2",
   },
-
   {
     id: 4,
     type: "video",
     title: "Unforgettable Moments",
     category: "Events",
     image: "/IMG_8173.png",
+    alt: "Ayoemmanuel performing live music at an event",
     video: "/WhatsApp Video 2026-11-19 at 11.26.14.mp4",
     size: "",
   },
-
   {
     id: 5,
     type: "image",
     title: "Musical Excellence",
     category: "Behind The Scenes",
     image: "/IMG_7658.jpg",
+    alt: "Behind the scenes of Ayoemmanuel's musical performances",
     size: "md:row-span-2",
   },
   {
@@ -43,6 +45,7 @@ const galleryItems = [
     title: "Talking Drum Performance",
     category: "Live Performance",
     image: "/IMG_8180.png",
+    alt: "Ayoemmanuel performing traditional talking drum music",
     video: "/WhatsApp Video 2026-11-19 at 11.22.59.mp4",
     size: "",
   },
@@ -52,6 +55,7 @@ const galleryItems = [
     title: "Wedding Celebration",
     category: "Events",
     image: "/IMG_8371.jpg",
+    alt: "Live musical entertainment at a wedding celebration",
     video: "/WhatsApp Video 2026-11-19 at 11.24.06.mp4",
     size: "",
   },
@@ -113,8 +117,9 @@ const Gallery = () => {
           >
             <img
               src={item.image}
-              alt={item.title}
+              alt={item.alt}
               loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
             />
 
@@ -174,6 +179,7 @@ const Gallery = () => {
               controls
               autoPlay
               playsInline
+              preload="metadata"
               className="w-full h-full rounded-xl object-contain bg-black"
             >
               Your browser does not support video playback.
