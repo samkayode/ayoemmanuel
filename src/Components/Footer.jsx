@@ -12,48 +12,67 @@ const Footer = () => {
           together again.
         </p>
         <hr className="border-0 h-px w-4/5 bg-amber-200 mx-auto mt-2"></hr>
+
         <div className="flex justify-center overflow-hidden py-4 mt-2">
-          <ul className="text-stone-100  flex flex-col  md:flex-row text-sm">
-            <a
-              href="#Header"
-              className="cursor-pointer  hover:text-amber-400 transition duration-700 px-3"
-            >
-              Home
-            </a>
-            <a
-              href="#About"
-              className="cursor-pointer px-3 hover:text-amber-400 transition duration-700"
-            >
-              About
-            </a>
+          <nav aria-label="Footer navigation">
+            <ul className="text-stone-100 flex flex-col md:flex-row text-sm">
+              <li>
+                <a
+                  href="#Header"
+                  className="block cursor-pointer hover:text-amber-400 transition duration-700 px-3"
+                >
+                  Home
+                </a>
+              </li>
 
-            <a
-              href="#Services"
-              className="cursor-pointer px-3 hover:text-amber-400 transition duration-700"
-            >
-              Services
-            </a>
+              <li>
+                <a
+                  href="#About"
+                  className="block cursor-pointer px-3 hover:text-amber-400 transition duration-700"
+                >
+                  About
+                </a>
+              </li>
 
-            <a
-              href="#Gallery"
-              className="cursor-pointer px-3 hover:text-amber-400 transition duration-700"
-            >
-              Gallery
-            </a>
-            <a
-              href="#Contact"
-              className="cursor-pointer px-3 hover:text-amber-400 transition duration-700"
-            >
-              Contact
-            </a>
-            <Link
-              to="/support"
-              className="cursor-pointer px-4 hover:text-amber-400 transition duration-700"
-            >
-              Support
-            </Link>
-          </ul>
+              <li>
+                <a
+                  href="#Services"
+                  className="block cursor-pointer px-3 hover:text-amber-400 transition duration-700"
+                >
+                  Services
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="#Gallery"
+                  className="block cursor-pointer px-3 hover:text-amber-400 transition duration-700"
+                >
+                  Gallery
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="#Contact"
+                  className="block cursor-pointer px-3 hover:text-amber-400 transition duration-700"
+                >
+                  Contact
+                </a>
+              </li>
+
+              <li>
+                <Link
+                  to="/support"
+                  className="block cursor-pointer px-4 hover:text-amber-400 transition duration-700"
+                >
+                  Support
+                </Link>
+              </li>
+            </ul>
+          </nav>
         </div>
+
         <hr className="border-0 h-px w-4/5 bg-amber-200 mx-auto mt-2"></hr>
         <div className="text-white flex mt-2  py-4  md:justify-center  gap-5  px-6">
           <p>AY0EMMANUEL</p>
