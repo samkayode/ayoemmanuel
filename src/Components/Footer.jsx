@@ -37,7 +37,7 @@ const Footer = () => {
               <li>
                 <a
                   href="#Services"
-                  className="flex items-center min-h-11 cursor-pointer px-3 py-3 hover:text-amber-400 transition duration-700"
+                  className="block cursor-pointer px-3 hover:text-amber-400 transition duration-700"
                 >
                   Services
                 </a>
