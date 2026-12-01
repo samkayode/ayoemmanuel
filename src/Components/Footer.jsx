@@ -15,7 +15,7 @@ const Footer = () => {
 
         <div className="flex justify-center overflow-hidden py-4 mt-2">
           <nav aria-label="Footer navigation">
-            <ul className="text-stone-100 flex flex-row md:flex-row gap-2 md:gap-1 text-sm">
+            <ul className="text-stone-100 grid grid-cols-3 gap-5 md:flex  md:gap-1 text-sm">
               <li>
                 <a
                   href="#Header"
