@@ -69,7 +69,7 @@ const Header = () => {
     text-left
   "
       >
-        <h3
+        <h1
           className="
   hero-title text-stone-200
   text-2xl sm:text-2xl
@@ -79,7 +79,7 @@ const Header = () => {
         >
           Where music meets energetic performance, Good vibe, audience
           interaction Emotions and unforgettable memories.
-        </h3>
+        </h1>
 
         <p
           className="hero-description max-w-2xl
