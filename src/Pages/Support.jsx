@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowUpRight, Heart, Music2 } from "lucide-react";
 
 const Support = () => {
   // Replace with Ayoemmanuel's actual PayPal donation link.
-  const paypalLink = "PASTE_PAYPAL_DONATION_LINK_HERE";
+  const paypalLink = "https://paypal.me/iamayoemmanuel";
 
   return (
     <section className="min-h-screen bg-[#08090B] text-white flex flex-col px-5 py-8">

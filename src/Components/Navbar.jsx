@@ -17,98 +17,44 @@ const Navbar = () => {
   return (
     <div className="absolute top-0 left-0 z-50 w-full">
       <div>
-        <div className="mx-auto flex justify-between items-center w-full px-3 sm:px-8 md:px-12 lg:px-16">
-          {/* Logo */}
-          <div className="hidden md:block">
-            <Link to="/">
-              <img
-                src="/ayo2.png"
-                alt="Ayoemmanuel"
-                className="w-30 sm:w-32 md:w-32 h-auto"
-              />
-            </Link>
+        <div className="mx-auto w-full px-3 sm:px-8 md:px-12 lg:px-16">
+          <div className="flex justify-between items-center">
+            {/* Logo */}
+            <div className="hidden md:block">
+              <Link to="/">
+                <img
+                  src="/ayo2.png"
+                  alt="Ayoemmanuel"
+                  className="w-30 sm:w-32 md:w-32 h-auto"
+                />
+              </Link>
+            </div>
+
+            {/* Desktop Navigation */}
+            <nav aria-label="Main navigation">
+              {/* Keep your existing desktop ul here */}
+            </nav>
+
+            {/* Booking Button */}
+            <a
+              href="/#Contact"
+              className="font-lg px-2 md:px-6 py-4 text-white hover:underline underline-offset-4 hover:text-amber-400 transition-all duration-300 text-base md:text-xl cursor-pointer whitespace-nowrap"
+            >
+              Book The Date
+            </a>
+
+            {/* Mobile Menu Button */}
+            <button
+              type="button"
+              onClick={openMenu}
+              aria-label="Open navigation menu"
+              aria-expanded={isMenu}
+              aria-controls="mobile-navigation"
+              className="text-amber-200 hover:text-amber-400 cursor-pointer md:hidden"
+            >
+              <Menu size={28} />
+            </button>
           </div>
-
-          {/* Desktop Navigation */}
-
-          {/* Desktop Navigation */}
-          <nav aria-label="Main navigation">
-            <ul className="hidden md:flex items-center text-stone-100">
-              <li>
-                <a
-                  href="/"
-                  className="block cursor-pointer hover:text-amber-400 px-6 transition duration-700"
-                >
-                  Home
-                </a>
-              </li>
-
-              <li>
-                <a
-                  href="/#About"
-                  className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
-                >
-                  About
-                </a>
-              </li>
-
-              <li>
-                <a
-                  href="/#Services"
-                  className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
-                >
-                  Services
-                </a>
-              </li>
-
-              <li>
-                <a
-                  href="/#Gallery"
-                  className="block cursor-pointer px-6 hover:text-amber-400 transition duration-700"
-                >
-                  Gallery
-                </a>
-              </li>
-
-              <li>
-                <a
-                  href="/#Contact"
-                  className="block cursor-pointer px-4 hover:text-amber-400 transition duration-700"
-                >
-                  Contact
-                </a>
-              </li>
-
-              <li>
-                <Link
-                  to="/support"
-                  className="block cursor-pointer px-4 hover:text-amber-400 transition duration-700"
-                >
-                  Support
-                </Link>
-              </li>
-            </ul>
-          </nav>
-
-          {/* Desktop Booking Button */}
-          <a
-            href="/#Contact"
-            className="font-lg px-6 py-4 text-white hover:underline underline-offset-4 hover:text-amber-400 hover:-translate-y-1 transition-all duration-300 text-xl cursor-pointer"
-          >
-            Book The Date
-          </a>
-
-          {/* Mobile Menu Button */}
-          <button
-            type="button"
-            onClick={openMenu}
-            aria-label="Open navigation menu"
-            aria-expanded={isMenu}
-            aria-controls="mobile-navigation"
-            className="text-amber-200 hover:text-amber-400 transition-colors duration-300 flex justify-end cursor-pointer md:hidden"
-          >
-            <Menu size={28} />
-          </button>
         </div>
       </div>
 
