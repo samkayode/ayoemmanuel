@@ -61,7 +61,7 @@ const Navbar = () => {
           {/* Desktop Booking Button */}
           <a
             href="/#Contact"
-            className="hidden md:block px-4 lg:px-6 py-4 text-white hover:text-amber-400 hover:underline underline-offset-4 transition-all duration-300 text-base lg:text-xl whitespace-nowrap"
+            className="block px-4 lg:px-6 py-4 text-white hover:text-amber-400 hover:underline underline-offset-4 transition-all duration-300 text-base lg:text-xl whitespace-nowrap"
           >
             Book The Date
           </a>
